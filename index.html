@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CFO,米国式10xCFOサービス情報 | 日本CFO政策道,三聖トラスト会計事務所</title>
+    <meta name="description" content="日本CFO政策道と、三聖トラスト会計事務所が提供する独自の米国式10xCFOサービス「ざいむまるごとパートナー」の加盟店向けサービスサイトです。サービス確認や説明会の個別予約が可能です。">
+    <meta name="keywords" content="CFO,米国式10xCFOサービス, 10xCFOファミリー, ざいむまるごとパートナー,福岡武彦,会計サービス,税務申告,給与計算,日本CFO政策道,三聖トラスト会計事務所">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <style>
+        /* ============================================
+           Citco風 - シックで洗練されたデザインシステム
+           ============================================ */
+        :root {
+            /* カラーパレット - ダーク&エレガント */
+            --primary: #0a1628;
+            --primary-light: #1a2842;
+            --primary-lighter: #2a3a5a;
+            --accent: #c5a572;
+            --accent-dark: #a68958;
+            --text: #1a1a1a;
+            --text-light: #666666;
+            --text-lighter: #999999;
+            --bg: #ffffff;
+            --bg-light: #f7f7f7;
+            --bg-dark: #0f1a2e;
+            --border: #e0e0e0;
+            
+            /* 影 - 控えめ */
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+            
+            /* フォント */
+            --font-main: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-accent: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            
+            /* トランジション - スムーズ */
+            --transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { 
+            font-family: var(--font-main); 
+            color: var(--text); 
+            line-height: 1.7; 
+            overflow-x: hidden;
+            background: var(--bg);
+            font-weight: 400;
+        }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 48px; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+
+        /* ============================================
+           ヘッダー - ミニマルで上質
+           ============================================ */
+        .header {
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            transition: var(--transition);
+        }
+        .header-content { 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            padding: 24px 0; 
+        }
+        .logo img { height: 42px; opacity: 0.95; transition: var(--transition); }
+        .logo:hover img { opacity: 1; }
+        
+        .nav ul { display: flex; list-style: none; gap: 48px; }
+        .nav a {
+            color: var(--text);
+            font-weight: 500;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            font-family: var(--font-main);
+            position: relative;
+        }
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+        .nav a:hover::after { width: 100%; }
+        
+        .cta-button-header {
+            background: var(--primary);
+            color: white;
+            padding: 12px 32px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-family: var(--font-main);
+            transition: var(--transition);
+            border: 1px solid var(--primary);
+        }
+        .cta-button-header:hover {
+            background: transparent;
+            color: var(--primary);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+        .mobile-menu-toggle span {
+            width: 24px;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 400px;
+            height: 100vh;
+            background: white;
+            box-shadow: var(--shadow-lg);
+            padding: 120px 48px 48px;
+            transition: right 0.5s cubic-bezier(0.4,0,0.2,1);
+            z-index: 999;
+        }
+        .mobile-menu.active { right: 0; }
+        .mobile-menu nav ul { list-style: none; }
+        .mobile-menu nav li { 
+            margin-bottom: 32px; 
+            opacity: 0; 
+            transform: translateY(20px); 
+        }
+        .mobile-menu.active nav li { animation: fadeInUp 0.5s forwards; }
+        .mobile-menu.active nav li:nth-child(1) { animation-delay: 0.1s; }
+        .mobile-menu.active nav li:nth-child(2) { animation-delay: 0.15s; }
+        .mobile-menu.active nav li:nth-child(3) { animation-delay: 0.2s; }
+        .mobile-menu.active nav li:nth-child(4) { animation-delay: 0.25s; }
+        .mobile-menu.active nav li:nth-child(5) { animation-delay: 0.3s; }
+        .mobile-menu.active nav li:nth-child(6) { animation-delay: 0.35s; }
+        
+        .mobile-menu nav a {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--text);
+            display: block;
+            padding: 12px 0;
+        }
+
+        /* ============================================
+           ファーストビュー - ダークでエレガント
+           ============================================ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-dark);
+            color: white;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(135deg, rgba(10,22,40,0.95) 0%, rgba(15,26,46,0.9) 100%),
+                url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+            opacity: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+            padding: 0 24px;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px 24px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-family: var(--font-accent);
+            margin-bottom: 48px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+        }
+        
+        .hero-title {
+            font-size: 64px;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 32px;
+            letter-spacing: -1px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+        }
+        .hero-title strong {
+            font-weight: 700;
+            color: var(--accent);
+        }
+        
+        .hero-subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 16px;
+            opacity: 0.9;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.6s forwards;
+        }
+        
+        .hero-description {
+            font-size: 16px;
+            margin-bottom: 64px;
+            opacity: 0.8;
+            line-height: 1.8;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.8s forwards;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 1s forwards;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 48px;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-family: var(--font-accent);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        
+        .cta-button.primary {
+            background: var(--accent);
+            color: white;
+            border: 1px solid var(--accent);
+        }
+        .cta-button.primary:hover {
+            background: transparent;
+            color: var(--accent);
+        }
+        
+        .cta-button.secondary {
+            background: transparent;
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .cta-button.secondary:hover {
+            border-color: white;
+            background: white;
+            color: var(--primary);
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 48px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+            opacity: 0;
+            animation: fadeIn 0.8s ease 1.5s forwards, bounce 2s ease 2s infinite;
+        }
+        .scroll-indicator span {
+            display: block;
+            width: 1px;
+            height: 48px;
+            background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent);
+            margin: 0 auto 16px;
+        }
+        .scroll-indicator p {
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-family: var(--font-accent);
+            font-weight: 500;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        /* ============================================
+           セクション共通
+           ============================================ */
+        section { padding: 120px 0; position: relative; }
+        
+        .section-header { margin-bottom: 80px; position: relative; }
+        .section-header.center { text-align: center; max-width: 800px; margin-left: auto; margin-right: auto; margin-bottom: 80px; }
+        
+        .section-label {
+            display: block;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            font-family: var(--font-accent);
+        }
+        
+        .section-title {
+            font-size: 48px;
+            font-weight: 300;
+            color: var(--text);
+            margin-bottom: 24px;
+            line-height: 1.3;
+            letter-spacing: -0.5px;
+        }
+        .section-title strong {
+            font-weight: 600;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--text-light);
+            font-weight: 400;
+            line-height: 1.8;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============================================
+           市場の課題セクション
+           ============================================ */
+        .market-challenge {
+            background: var(--bg-light);
+        }
+        
+        .challenge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin-bottom: 80px;
+        }
+        
+        .challenge-card {
+            background: white;
+            padding: 48px 40px;
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+        .challenge-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .challenge-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .challenge-card:hover .challenge-icon {
+            background: var(--accent);
+        }
+        .challenge-icon i {
+            font-size: 28px;
+            color: white;
+        }
+        
+        .challenge-card h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+        .challenge-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+        
+        .market-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 48px;
+            margin-top: 80px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 48px 32px;
+            background: white;
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+        .stat-item:hover {
+            border-color: var(--accent);
+        }
+        
+        .stat-number {
+            font-size: 56px;
+            font-weight: 300;
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-family: var(--font-accent);
+        }
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* ============================================
+           サービス内容
+           ============================================ */
+        .services {
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 40px;
+        }
+        
+        .service-card {
+            position: relative;
+            background: var(--bg-light);
+            padding: 48px 40px;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+        .service-card:hover {
+            background: white;
+            border-color: var(--border);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .service-number {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 80px;
+            font-weight: 300;
+            color: rgba(0,0,0,0.03);
+            font-family: var(--font-accent);
+            line-height: 1;
+        }
+        
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            transition: var(--transition);
+        }
+        .service-card:hover .service-icon {
+            background: var(--accent);
+        }
+        .service-icon i {
+            font-size: 24px;
+            color: white;
+        }
+        
+        .service-card h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+        .service-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ============================================
+           FC加盟のメリット
+           ============================================ */
+        .benefits {
+            background: var(--bg-light);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 48px 40px;
+            border-left: 4px solid var(--accent);
+            transition: var(--transition);
+        }
+        .benefit-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .benefit-number {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+            font-family: var(--font-accent);
+        }
+
+        .benefit-card h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        .benefit-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ============================================
+           収益モデル
+           ============================================ */
+        .revenue {
+            background: white;
+        }
+
+        .revenue-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .revenue-card {
+            background: var(--bg-light);
+            padding: 56px 48px;
+            text-align: center;
+            border-top: 3px solid var(--accent);
+            transition: var(--transition);
+        }
+        .revenue-card:hover {
+            background: white;
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .revenue-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            transition: var(--transition);
+        }
+        .revenue-card:hover .revenue-icon {
+            background: var(--accent);
+        }
+        .revenue-icon i {
+            font-size: 36px;
+            color: white;
+        }
+
+        .revenue-card h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: var(--text);
+        }
+
+        .revenue-amount {
+            font-size: 40px;
+            font-weight: 300;
+            color: var(--primary);
+            margin-bottom: 24px;
+            font-family: var(--font-accent);
+        }
+
+        .revenue-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ============================================
+           サポート体制
+           ============================================ */
+        .support {
+            background: var(--bg-light);
+        }
+
+        .support-timeline {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .support-step {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 64px;
+            position: relative;
+        }
+        .support-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 39px;
+            top: 80px;
+            width: 1px;
+            height: calc(100% - 40px);
+            background: var(--border);
+        }
+
+        .support-number-wrap {
+            flex-shrink: 0;
+        }
+
+        .support-number {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 300;
+            font-family: var(--font-accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .support-content {
+            flex: 1;
+            padding-top: 12px;
+        }
+
+        .support-content h3 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        .support-content p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ============================================
+           ターゲット層
+           ============================================ */
+        .target {
+            background: white;
+        }
+
+        .target-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .target-card {
+            background: var(--bg-light);
+            padding: 48px 32px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+        .target-card:hover {
+            background: white;
+            border-color: var(--border);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .target-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            transition: var(--transition);
+        }
+        .target-card:hover .target-icon {
+            background: var(--accent);
+        }
+        .target-icon i {
+            font-size: 32px;
+            color: white;
+        }
+
+        .target-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        .target-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        /* ============================================
+           加盟の流れ
+           ============================================ */
+        .flow {
+            background: var(--bg-light);
+        }
+
+        .flow-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+
+        .flow-step {
+            background: white;
+            padding: 40px 24px;
+            text-align: center;
+            border-top: 3px solid var(--primary);
+            transition: var(--transition);
+        }
+        .flow-step:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+            border-top-color: var(--accent);
+        }
+
+        .flow-number {
+            width: 64px;
+            height: 64px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 24px;
+            font-weight: 600;
+            font-family: var(--font-accent);
+            transition: var(--transition);
+        }
+        .flow-step:hover .flow-number {
+            background: var(--accent);
+        }
+
+        .flow-step h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        .flow-step p {
+            color: var(--text-light);
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           FAQ
+           ============================================ */
+        .faq {
+            background: white;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-light);
+            margin-bottom: 16px;
+            border-left: 3px solid var(--primary);
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-left-color: var(--accent);
+        }
+        .faq-item.active {
+            background: white;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-question {
+            padding: 28px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            gap: 24px;
+        }
+
+        .faq-question h3 {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--text);
+            flex: 1;
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .faq-item.active .faq-icon {
+            background: var(--accent);
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 32px 28px;
+        }
+
+        .faq-answer p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ============================================
+           お問い合わせフォーム
+           ============================================ */
+        .contact {
+            background: var(--bg-light);
+        }
+
+        .contact-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 56px 48px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-group {
+            margin-bottom: 32px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+            font-family: var(--font-accent);
+            text-transform: uppercase;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid var(--border);
+            background: var(--bg-light);
+            font-family: var(--font-main);
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+        }
+
+        .form-textarea {
+            min-height: 160px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 20px;
+            background: var(--primary);
+            color: white;
+            border: 1px solid var(--primary);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-family: var(--font-accent);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .form-submit:hover {
+            background: transparent;
+            color: var(--primary);
+        }
+
+        /* ============================================
+           フッター
+           ============================================ */
+        .footer {
+            background: var(--primary);
+            color: rgba(255,255,255,0.8);
+            padding: 80px 0 40px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 56px;
+            margin-bottom: 64px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            font-family: var(--font-accent);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 16px;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+        .footer-section a:hover {
+            color: var(--accent);
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.6);
+            font-size: 13px;
+        }
+
+        /* レスポンシブ */
+        .pc-only { display: inline; }
+        
+        @media (max-width: 768px) {
+            .container { padding: 0 24px; }
+            .pc-only { display: none; }
+            .nav, .cta-button-header { display: none; }
+            .mobile-menu-toggle { display: flex; }
+            .hero-title { font-size: 36px; }
+            .section-title { font-size: 32px; }
+            section { padding: 80px 0; }
+            .challenge-grid, .services-grid, .benefits-grid, .revenue-grid, .target-grid, .flow-grid { 
+                grid-template-columns: 1fr; 
+            }
+            .support-step {
+                gap: 24px;
+            }
+            .support-number {
+                width: 64px;
+                height: 64px;
+                font-size: 24px;
+            }
+            .support-step:not(:last-child)::after {
+                left: 31px;
+            }
+            .contact-form {
+                padding: 40px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://www.genspark.ai/api/files/s/1MBGot2B" alt="日本CFO政策道 CPPJ">
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#about">サービス内容</a></li>
+                        <li><a href="#benefits">FC加盟のメリット</a></li>
+                        <li><a href="#support">サポート体制</a></li>
+                        <li><a href="#flow">加盟の流れ</a></li>
+                        <li><a href="#faq">よくある質問</a></li>
+                    </ul>
+                </nav>
+                <a href="#contact" class="cta-button-header">資料請求</a>
+                <button class="mobile-menu-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <nav>
+            <ul>
+                <li><a href="#about">サービス内容</a></li>
+                <li><a href="#benefits">FC加盟のメリット</a></li>
+                <li><a href="#support">サポート体制</a></li>
+                <li><a href="#flow">加盟の流れ</a></li>
+                <li><a href="#faq">よくある質問</a></li>
+                <li><a href="#contact">資料請求</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <div class="hero-badge">Established Business Model</div>
+                    <h1 class="hero-title">
+                        <strong>中小企業の財務</strong>を支える、<br>
+                        新しいビジネスモデル
+                    </h1>
+                    <p class="hero-subtitle">経営者の右腕として、企業の成長を財務面から支援する</p>
+                    <p class="hero-description">確立されたビジネスモデルと充実したサポート体制で、<br class="pc-only">あなたの独立・新規事業をバックアップします</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="cta-button primary">
+                            <span>資料請求・説明会申込</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#about" class="cta-button secondary">
+                            <span>詳しく見る</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+            <p>SCROLL</p>
+        </div>
+    </section>
+
+    <section class="market-challenge">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Market Needs</span>
+                <h2 class="section-title">今、<strong>中小企業が直面</strong>している課題</h2>
+                <p class="section-subtitle">財務・経営支援の専門家ニーズが高まっています</p>
+            </div>
+            <div class="challenge-grid">
+                <div class="challenge-card fade-in">
+                    <div class="challenge-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>財務戦略の欠如</h3>
+                    <p>多くの中小企業は日々の業務に追われ、中長期的な財務戦略を描けていません。</p>
+                </div>
+                <div class="challenge-card fade-in">
+                    <div class="challenge-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>CFO人材の不足</h3>
+                    <p>財務専門家を雇用する余裕がなく、経営者が全てを担っている現状があります。</p>
+                </div>
+                <div class="challenge-card fade-in">
+                    <div class="challenge-icon"><i class="fas fa-coins"></i></div>
+                    <h3>資金調達の困難</h3>
+                    <p>金融機関との交渉や補助金申請など、資金調達に関する専門知識が不足しています。</p>
+                </div>
+                <div class="challenge-card fade-in">
+                    <div class="challenge-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>事業承継の課題</h3>
+                    <p>後継者問題や事業承継の財務的側面で、適切なアドバイスが求められています。</p>
+                </div>
+            </div>
+            <div class="market-stats">
+                <div class="stat-item fade-in">
+                    <div class="stat-number">360万社</div>
+                    <div class="stat-label">中小企業数（潜在市場）</div>
+                </div>
+                <div class="stat-item fade-in">
+                    <div class="stat-number">78%</div>
+                    <div class="stat-label">財務支援を必要とする企業</div>
+                </div>
+                <div class="stat-item fade-in">
+                    <div class="stat-number">年々増加</div>
+                    <div class="stat-label">CFOアウトソーシング需要</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="services">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Our Services</span>
+                <h2 class="section-title"><strong>提供する</strong>サービス</h2>
+                <p class="section-subtitle">中小企業の財務・経営を総合的に支援する6つのサービス</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-number">01</div>
+                    <div class="service-icon"><i class="fas fa-chess-king"></i></div>
+                    <h3>財務戦略策定支援</h3>
+                    <p>企業の現状分析から中長期的な財務戦略を策定。経営目標達成のためのロードマップを作成します。</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-number">02</div>
+                    <div class="service-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>資金調達サポート</h3>
+                    <p>金融機関との交渉、融資申請、資本政策の立案など、あらゆる資金調達をサポートします。</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-number">03</div>
+                    <div class="service-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3>経営計画作成支援</h3>
+                    <p>事業計画書、予算管理、KPI設定など、経営の見える化をサポートします。</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-number">04</div>
+                    <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>月次決算・財務分析</h3>
+                    <p>タイムリーな月次決算と財務分析で、経営判断をサポート。問題の早期発見・解決を実現します。</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-number">05</div>
+                    <div class="service-icon"><i class="fas fa-gift"></i></div>
+                    <h3>補助金・助成金申請支援</h3>
+                    <p>国や自治体の補助金・助成金情報の提供から申請書作成、採択後のフォローまで対応します。</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-number">06</div>
+                    <div class="service-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>事業承継・M&A支援</h3>
+                    <p>事業承継計画の策定、株価算定、M&Aのデューデリジェンスなど、承継を成功に導きます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Franchise Benefits</span>
+                <h2 class="section-title"><strong>FC加盟の</strong>メリット</h2>
+                <p class="section-subtitle">確立されたビジネスモデルで、安定した事業展開が可能です</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 01</div>
+                    <h3>ブランド力の活用</h3>
+                    <p>日本CFO政策道(CPPJ)の確立されたブランドと信頼性を活用し、スムーズな顧客獲得が可能です。</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 02</div>
+                    <h3>充実した研修制度</h3>
+                    <p>財務コンサルティングに必要な知識・スキルを、体系的な研修プログラムで習得できます。</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 03</div>
+                    <h3>営業支援ツール提供</h3>
+                    <p>顧客管理システム、提案書テンプレート、分析ツールなど、営業活動を効率化するツールを提供します。</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 04</div>
+                    <h3>継続的なサポート</h3>
+                    <p>本部の専任担当者が、経営相談から実務課題まで、継続的にサポートします。</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 05</div>
+                    <h3>ネットワーク構築</h3>
+                    <p>全国の加盟店との情報交換・事例共有により、ノウハウを蓄積できます。</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">Benefit 06</div>
+                    <h3>安定収益モデル</h3>
+                    <p>顧問契約による安定的な収益基盤と、スポット案件による成長性を両立できます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="revenue">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Revenue Model</span>
+                <h2 class="section-title"><strong>収支</strong>モデル</h2>
+                <p class="section-subtitle">明確な初期費用と投資回収プラン</p>
+            </div>
+            
+            <!-- 初期費用 -->
+            <div class="revenue-initial" style="background: var(--bg-light); padding: 48px; margin-bottom: 64px; border-left: 4px solid var(--accent);">
+                <h3 style="font-size: 24px; font-weight: 600; margin-bottom: 32px; color: var(--text); text-align: center;">
+                    <i class="fas fa-coins" style="color: var(--accent); margin-right: 12px;"></i>
+                    初期費用
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                    <div class="fade-in" style="background: white; padding: 32px; border-radius: 2px; box-shadow: var(--shadow-sm);">
+                        <div style="font-size: 14px; color: var(--text-light); margin-bottom: 12px; font-weight: 600; letter-spacing: 1px;">加盟金</div>
+                        <div style="font-size: 40px; font-weight: 300; color: var(--primary); font-family: var(--font-accent); margin-bottom: 8px;">300万円</div>
+                        <div style="font-size: 13px; color: var(--text-lighter);">ブランド使用権・研修費用含む</div>
+                    </div>
+                    <div class="fade-in" style="background: white; padding: 32px; border-radius: 2px; box-shadow: var(--shadow-sm);">
+                        <div style="font-size: 14px; color: var(--text-light); margin-bottom: 12px; font-weight: 600; letter-spacing: 1px;">顧客管理ツール導入費用</div>
+                        <div style="font-size: 40px; font-weight: 300; color: var(--primary); font-family: var(--font-accent); margin-bottom: 8px;">3万円</div>
+                        <div style="font-size: 13px; color: var(--text-lighter);">業務管理システムの初期設定</div>
+                    </div>
+                    <div class="fade-in" style="background: var(--primary); padding: 32px; border-radius: 2px; box-shadow: var(--shadow-md); color: white;">
+                        <div style="font-size: 14px; margin-bottom: 12px; font-weight: 600; letter-spacing: 1px; opacity: 0.9;">合計初期投資</div>
+                        <div style="font-size: 48px; font-weight: 700; font-family: var(--font-accent); margin-bottom: 8px;">303万円</div>
+                        <div style="font-size: 13px; opacity: 0.8;">開業に必要な初期投資総額</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3か月の収支モデル -->
+            <div class="section-header center" style="margin-bottom: 48px;">
+                <h3 style="font-size: 28px; font-weight: 600; margin-bottom: 16px; color: var(--text);">
+                    <i class="fas fa-chart-line" style="color: var(--accent); margin-right: 12px;"></i>
+                    3か月の収支モデル
+                </h3>
+                <p style="font-size: 16px; color: var(--text-light); margin-bottom: 8px;">1件あたりの売上高<strong style="color: var(--primary);">20万円</strong>で算出</p>
+                <p style="font-size: 15px; color: var(--text-light);">3か月で4件を獲得し、年間の売上高<strong style="color: var(--accent);">860万円</strong>を増加させる場合</p>
+            </div>
+
+            <div class="revenue-timeline" style="max-width: 900px; margin: 0 auto 64px;">
+                <div class="revenue-month fade-in" style="display: flex; gap: 32px; margin-bottom: 40px; padding: 32px; background: white; border-left: 4px solid var(--primary); box-shadow: var(--shadow-sm);">
+                    <div style="flex-shrink: 0;">
+                        <div style="width: 80px; height: 80px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; font-family: var(--font-accent);">1</div>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4 style="font-size: 20px; font-weight: 600; margin-bottom: 12px; color: var(--text);">1か月目:1件の獲得</h4>
+                        <div style="font-size: 32px; font-weight: 300; color: var(--accent); font-family: var(--font-accent); margin-bottom: 8px;">売上高20万円増加</div>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.7;">研修後、最初の顧客獲得を目指します。本部の営業支援を活用してスムーズなスタートを切ります。</p>
+                    </div>
+                </div>
+
+                <div class="revenue-month fade-in" style="display: flex; gap: 32px; margin-bottom: 40px; padding: 32px; background: white; border-left: 4px solid var(--primary); box-shadow: var(--shadow-sm);">
+                    <div style="flex-shrink: 0;">
+                        <div style="width: 80px; height: 80px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; font-family: var(--font-accent);">2</div>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4 style="font-size: 20px; font-weight: 600; margin-bottom: 12px; color: var(--text);">2か月目:1件の獲得</h4>
+                        <div style="font-size: 32px; font-weight: 300; color: var(--accent); font-family: var(--font-accent); margin-bottom: 8px;">売上高20万円増加</div>
+                        <p style="font-size: 14px; color: var(--text-light); line-height: 1.7;">継続的な営業活動で、2件目を獲得。実績ができることで信頼性が向上します。</p>
+                    </div>
+                </div>
+
+                <div class="revenue-month fade-in" style="display: flex; gap: 32px; margin-bottom: 40px; padding: 32px; background: var(--accent); color: white; border-left: 4px solid var(--primary); box-shadow: var(--shadow-md);">
+                    <div style="flex-shrink: 0;">
+                        <div style="width: 80px; height: 80px; background: white; color: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; font-family: var(--font-accent);">3</div>
+                    </div>
+                    <div style="flex: 1;">
+                        <h4 style="font-size: 20px; font-weight: 600; margin-bottom: 12px;">◆3か月目:2件の獲得</h4>
+                        <div style="font-size: 32px; font-weight: 700; font-family: var(--font-accent); margin-bottom: 8px;">売上高40万円増加</div>
+                        <p style="font-size: 14px; opacity: 0.95; line-height: 1.7;">累計4件の顧客を獲得。月額売上が安定し、経営が軌道に乗ります。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 投資回収 -->
+            <div class="fade-in" style="max-width: 700px; margin: 0 auto; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; padding: 48px; border-radius: 2px; box-shadow: var(--shadow-lg); text-align: center;">
+                <div style="font-size: 14px; font-weight: 600; letter-spacing: 2px; margin-bottom: 16px; opacity: 0.9;">投資回収期間</div>
+                <div style="font-size: 64px; font-weight: 300; font-family: var(--font-accent); margin-bottom: 16px; line-height: 1;">
+                    <strong style="font-weight: 700;">5</strong>か月程度
+                </div>
+                <p style="font-size: 16px; opacity: 0.9; line-height: 1.7;">を想定。その後は安定した収益基盤を構築できます。</p>
+                <div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.2); font-size: 14px; opacity: 0.85;">
+                    <i class="fas fa-check-circle" style="margin-right: 8px;"></i>
+                    3か月目以降、毎月80万円の売上高を確保することで、短期間での回収が可能です。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="support" class="support">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Support System</span>
+                <h2 class="section-title"><strong>サポート</strong>体制</h2>
+                <p class="section-subtitle">開業から事業拡大まで、万全のサポート体制</p>
+            </div>
+            <div class="support-timeline">
+                <div class="support-step fade-in">
+                    <div class="support-number-wrap">
+                        <div class="support-number">1</div>
+                    </div>
+                    <div class="support-content">
+                        <h3>開業前研修</h3>
+                        <p>財務コンサルティングの基礎から実践まで、3ヶ月間の集中研修プログラム。オンライン・オフライン併用で柔軟に受講可能です。</p>
+                    </div>
+                </div>
+                <div class="support-step fade-in">
+                    <div class="support-number-wrap">
+                        <div class="support-number">2</div>
+                    </div>
+                    <div class="support-content">
+                        <h3>開業準備支援</h3>
+                        <p>事務所選定、システム導入、名刺・HPなど営業ツール作成まで、開業に必要な準備を全面サポートします。</p>
+                    </div>
+                </div>
+                <div class="support-step fade-in">
+                    <div class="support-number-wrap">
+                        <div class="support-number">3</div>
+                    </div>
+                    <div class="support-content">
+                        <h3>営業活動支援</h3>
+                        <p>本部からのリード提供、営業同行、提案書レビューなど、初期の顧客獲得を強力にバックアップします。</p>
+                    </div>
+                </div>
+                <div class="support-step fade-in">
+                    <div class="support-number-wrap">
+                        <div class="support-number">4</div>
+                    </div>
+                    <div class="support-content">
+                        <h3>実務サポート</h3>
+                        <p>専門家ネットワークとの連携、難易度の高い案件への助言など、実務面での継続的なサポートを提供します。</p>
+                    </div>
+                </div>
+                <div class="support-step fade-in">
+                    <div class="support-number-wrap">
+                        <div class="support-number">5</div>
+                    </div>
+                    <div class="support-content">
+                        <h3>事業拡大支援</h3>
+                        <p>スタッフ採用支援、マーケティング強化、新サービス開発など、事業成長フェーズに応じたサポートを実施します。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="target">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Target</span>
+                <h2 class="section-title"><strong>こんな方に</strong>おすすめ</h2>
+                <p class="section-subtitle">多様なバックグラウンドの方が活躍しています</p>
+            </div>
+            <div class="target-grid">
+                <div class="target-card fade-in">
+                    <div class="target-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>会計事務所経験者</h3>
+                    <p>税務会計の知識を活かし、コンサルティング領域へ</p>
+                </div>
+                <div class="target-card fade-in">
+                    <div class="target-icon"><i class="fas fa-building"></i></div>
+                    <h3>企業財務経験者</h3>
+                    <p>企業での財務経験を、複数企業のサポートに展開</p>
+                </div>
+                <div class="target-card fade-in">
+                    <div class="target-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>金融機関出身者</h3>
+                    <p>金融知識と人脈を活かした独立開業</p>
+                </div>
+                <div class="target-card fade-in">
+                    <div class="target-icon"><i class="fas fa-users"></i></div>
+                    <h3>経営コンサルタント</h3>
+                    <p>財務領域の専門性を強化し、サービス拡充</p>
+                </div>
+                <div class="target-card fade-in">
+                    <div class="target-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>起業志望者</h3>
+                    <p>確立されたモデルで、安定した独立を実現</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="flow" class="flow">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Process</span>
+                <h2 class="section-title"><strong>加盟の</strong>流れ</h2>
+                <p class="section-subtitle">お問い合わせから開業まで、スムーズにサポート</p>
+            </div>
+            <div class="flow-grid">
+                <div class="flow-step fade-in">
+                    <div class="flow-number">1</div>
+                    <h3>お問い合わせ</h3>
+                    <p>Webまたは電話でお気軽にお問い合わせください</p>
+                </div>
+                <div class="flow-step fade-in">
+                    <div class="flow-number">2</div>
+                    <h3>説明会参加</h3>
+                    <p>事業内容・収益モデルについて詳しくご説明します</p>
+                </div>
+                <div class="flow-step fade-in">
+                    <div class="flow-number">3</div>
+                    <h3>個別面談</h3>
+                    <p>ご経験やご希望を伺い、最適なプランをご提案</p>
+                </div>
+                <div class="flow-step fade-in">
+                    <div class="flow-number">4</div>
+                    <h3>契約締結</h3>
+                    <p>加盟契約を締結し、開業準備を開始します</p>
+                </div>
+                <div class="flow-step fade-in">
+                    <div class="flow-number">5</div>
+                    <h3>研修受講</h3>
+                    <p>3ヶ月間の充実した研修プログラムを受講</p>
+                </div>
+                <div class="flow-step fade-in">
+                    <div class="flow-number">6</div>
+                    <h3>開業</h3>
+                    <p>万全のサポート体制のもと、事業スタート</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title"><strong>よくある</strong>ご質問</h2>
+                <p class="section-subtitle">加盟に関するご質問にお答えします</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>加盟に必要な資格はありますか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>特定の資格は必須ではありませんが、会計・財務の基礎知識、ビジネス経験があると望ましいです。研修プログラムで必要なスキルを習得できます。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>初期投資はどのくらい必要ですか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>加盟金、研修費、開業準備費用を含めて、約300万円〜500万円が目安です。詳細は個別面談にてご説明いたします。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>どのくらいの期間で開業できますか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>契約締結から開業まで、通常3〜6ヶ月程度です。研修受講と並行して開業準備を進めることで、スムーズな開業が可能です。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>在宅・副業での開業は可能ですか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>在宅での開業は可能です。ただし、顧客との面談環境の確保が必要です。副業については、現在の雇用契約をご確認の上、ご相談ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>ロイヤリティの仕組みを教えてください</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>月額固定ロイヤリティ+売上の一定割合という形式です。詳細な料率は個別面談にてご説明いたします。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>営業経験がなくても大丈夫ですか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>研修プログラムには営業スキル向上の内容も含まれています。また、本部からのリード提供や営業同行支援もありますのでご安心ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>競合他社との違いは何ですか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>中小企業に特化した包括的な財務サポート、充実した研修・サポート体制、確立されたブランド力が強みです。単なる記帳代行ではなく、経営パートナーとしてのポジショニングが可能です。</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <h3>複数店舗の展開は可能ですか?</h3>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>はい、可能です。1店舗目が軌道に乗った後、エリアマスター契約により複数拠点の展開も支援しています。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title"><strong>お問い合わせ</strong></h2>
+                <p class="section-subtitle">まずは無料資料請求・説明会へご参加ください</p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">お名前 *</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">メールアドレス *</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">電話番号</label>
+                        <input type="tel" id="phone" name="phone" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">お問い合わせ内容</label>
+                        <textarea id="message" name="message" class="form-textarea"></textarea>
+                    </div>
+                    <div id="formMessage" style="display: none; padding: 16px; margin-bottom: 20px; border-radius: 4px; font-size: 14px;"></div>
+                    <button type="submit" class="form-submit" id="submitBtn">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>日本CFO政策道(CPPJ)</h3>
+                    <p>中小企業の財務を支える、新しいビジネスモデル</p>
+                    <p style="margin-top: 24px;">ざいむまるごとパートナー<br>フランチャイズ事業</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#about">サービス内容</a></li>
+                        <li><a href="#benefits">FC加盟のメリット</a></li>
+                        <li><a href="#support">サポート体制</a></li>
+                        <li><a href="#flow">加盟の流れ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="#faq">よくある質問</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                        <li><a href="#">利用規約</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>お気軽にお問い合わせください</p>
+                    <p style="margin-top: 16px;">
+                        Email: <a href="mailto:cfo@4gyo.jp" style="color: var(--accent); text-decoration: underline;">cfo@4gyo.jp</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 日本CFO政策道(CPPJ) - ざいむまるごとパートナー. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            initMobileMenu();
+            initScrollAnimations();
+            initSmoothScroll();
+            initFAQ();
+            initForm();
+        });
+
+        function initMobileMenu() {
+            const toggle = document.querySelector('.mobile-menu-toggle');
+            const menu = document.querySelector('.mobile-menu');
+            const links = document.querySelectorAll('.mobile-menu a');
+            
+            if (toggle && menu) {
+                toggle.addEventListener('click', () => {
+                    menu.classList.toggle('active');
+                });
+                
+                links.forEach(link => {
+                    link.addEventListener('click', () => {
+                        menu.classList.remove('active');
+                    });
+                });
+                
+                document.addEventListener('click', (e) => {
+                    if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+                        menu.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        function initScrollAnimations() {
+            const elements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            elements.forEach(el => observer.observe(el));
+        }
+
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') {
+                        e.preventDefault();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                        return;
+                    }
+                    const target = document.getElementById(href.substring(1));
+                    if (target) {
+                        e.preventDefault();
+                        const headerHeight = document.querySelector('.header').offsetHeight;
+                        window.scrollTo({ 
+                            top: target.offsetTop - headerHeight - 20, 
+                            behavior: 'smooth' 
+                        });
+                    }
+                });
+            });
+        }
+
+        function initFAQ() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all items
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                    });
+                    
+                    // Open clicked item if it wasn't active
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        function initForm() {
+            const form = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const formMessage = document.getElementById('formMessage');
+            
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    
+                    // ボタンを無効化
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = '送信中...';
+                    formMessage.style.display = 'none';
+                    
+                    // フォームデータを取得
+                    const formData = new FormData(form);
+                    
+                    try {
+                        // PHPファイルにPOST送信
+                        const response = await fetch('send-mail.php', {
+                            method: 'POST',
+                            body: formData
+                        });
+                        
+                        const result = await response.json();
+                        
+                        if (result.success) {
+                            // 成功メッセージを表示
+                            formMessage.style.display = 'block';
+                            formMessage.style.backgroundColor = '#d4edda';
+                            formMessage.style.color = '#155724';
+                            formMessage.style.border = '1px solid #c3e6cb';
+                            formMessage.textContent = result.message;
+                            
+                            // フォームをリセット
+                            form.reset();
+                        } else {
+                            // エラーメッセージを表示
+                            formMessage.style.display = 'block';
+                            formMessage.style.backgroundColor = '#f8d7da';
+                            formMessage.style.color = '#721c24';
+                            formMessage.style.border = '1px solid #f5c6cb';
+                            formMessage.innerHTML = result.message;
+                        }
+                    } catch (error) {
+                        // ネットワークエラー等
+                        formMessage.style.display = 'block';
+                        formMessage.style.backgroundColor = '#f8d7da';
+                        formMessage.style.color = '#721c24';
+                        formMessage.style.border = '1px solid #f5c6cb';
+                        formMessage.textContent = 'エラーが発生しました。お手数ですが、直接メールにてお問い合わせください。';
+                    } finally {
+                        // ボタンを再度有効化
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = '送信する';
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>
